@@ -33,10 +33,10 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@noble/hashes": "2.4.0",
-    "@scure/base": "2.4.0",
-    "@scure/bip32": "2.4.0",
-    "openpgp": "6.3.2",
+    "@noble/hashes": "2.5.0",
+    "@scure/base": "2.5.1",
+    "@scure/bip32": "2.5.0",
+    "openpgp": "6.3.3",
     "qrcode-generator": "2.0.4",
     "shamir-secret-sharing": "0.0.4"
   },
